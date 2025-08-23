@@ -1,0 +1,2 @@
+# Screenshots folder for PWA app store listings
+# Screenshots will be automatically generated during app usage
